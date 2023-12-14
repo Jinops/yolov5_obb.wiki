@@ -1,5 +1,4 @@
-
-# Error
+# Numpy problems
 
 ## Error: `The DType <class 'numpy._IntegerAbstractDType'> could not be promoted by <class 'numpy.dtypes.StrDType'>.`
 - Full context: 
@@ -30,10 +29,16 @@ Traceback (most recent call last):
 AttributeError: module 'numpy' has no attribute 'int'
 ```
 
-- Fix: [[290042d](https://github.com/Jinops/yolov5_obb/commit/290042db808c591f704c0ca11f63d6fb25788038)] change `np.int` to `np.int32` 
+- Fix: [290042d](https://github.com/Jinops/yolov5_obb/commit/290042db808c591f704c0ca11f63d6fb25788038) (change `np.int` to `np.int32`)
 - Ref: [issues](https://github.com/hukaixuan19970627/yolov5_obb/issues/571)
 
 ## Error: `'list' object has no attribute 'tolist'`
-- Full context: _
 - Fix: [efc2587](https://github.com/Jinops/yolov5_obb/commit/efc25879d4868c917183bff0229ed5aa54e40573)
 - Ref: [issues](https://github.com/hukaixuan19970627/yolov5_obb/issues/375)
+
+# Other problems
+
+## Error on installing `nms_rotated`
+- `THC/THC.h: No such file or directory`
+- Fix: [9902ac4](https://github.com/Jinops/yolov5_obb/commit/9902ac459d5d75fa5a0eec0293009e9e50fe8d71) (Replace `nms_rotated`)
+- Ref: https://github.com/hukaixuan19970627/yolov5_obb/issues/607#issuecomment-1763285095
